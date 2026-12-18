@@ -58,3 +58,7 @@ This project helped me strengthen my practical knowledge of Python, data analysi
 
 **Project Domain:** Data Analytics  
 **Tools:** Python | Power BI | Pandas | NumPy | Matplotlib
+
+## Dashboard Preview
+
+![Sales Dashboard](Dashboard_Preview.png)
